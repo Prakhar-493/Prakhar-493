@@ -173,14 +173,6 @@ I am open to freelance development projects and collaborations.
 
 ---
 
-## 📈 GitHub Activity
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Prakhar-493&theme=github-dark&hide_border=true" width="100%" />
-</p>
-
----
-
 ## 🎯 My Goals
 
 - Build production-ready SaaS products
@@ -207,10 +199,3 @@ I'm open to freelance opportunities, startup collaborations and interesting deve
 
 ---
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Prakhar-493&style=for-the-badge&color=black" />
-</p>
-
-<p align="center">
-  ⭐ Thanks for visiting! Let's build something meaningful.
-</p>

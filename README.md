@@ -39,7 +39,7 @@ An AI-powered engineering platform focused on connecting development tools and t
 - Context-driven engineering workflows
 - AI-powered engineering intelligence
 
-**Tech Stack:** Next.js, TypeScript, FastAPI, PostgreSQL, Docker
+**Tech Stack:** Next.js, TypeScript, FastAPI, MongoDB, Docker
 
 🔗 **Live Website:** [kiyoai.in](https://www.kiyoai.in/)
 
@@ -80,7 +80,7 @@ An AI-powered sales automation product designed to streamline lead engagement, q
 - Automated follow-ups
 - Calendar booking workflows
 
-**Tech Stack:** [Add verified technologies used in the deployed application]
+**Tech Stack:** Next.js, TypeScript, nodejs, MongoDB, Docker
 
 🔗 **Live Website:** [CallwiseAI](https://callwise-ai-seven.vercel.app/)
 
